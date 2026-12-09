@@ -7,6 +7,16 @@ touches. Release notes: [docs/releases](docs/releases).
 
 ## Unreleased
 
+## v0.3.2
+
+Fix (Xo 0.55 and later): `auth`, `auth/credentials`, `compute/metadata`, `storage`, `bigquery` and
+the Clock and Rand parameters of 45 API modules use `Clock[clock]`, `Rand[rand]` and
+`sync` in closure types over a Mutex or Chan (786d34e6), so programs
+requiring them build on current Xo (checked with Xo 0.60.0). The root
+and the 49 modules that changed are tagged v0.3.2 (`storage` v0.3.3) and
+require each other at those versions; the other modules stay at v0.3.1.
+Notes: [docs/releases/v0.3.2.md](docs/releases/v0.3.2.md).
+
 ## storage v0.3.2
 
 Fix (`storage` module): the retry check of `http.ClientErr` ends in a

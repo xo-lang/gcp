@@ -1,4 +1,4 @@
 module github.com/xo-lang/gcp/chat/apiv1
 edition preview
 
-require github.com/xo-lang/gcp v0.3.1
+require github.com/xo-lang/gcp v0.3.2
